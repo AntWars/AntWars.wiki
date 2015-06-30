@@ -6,7 +6,7 @@
 
 [x] Определение что такое этот «какой-нибудь» вид. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
-[] Создание GUI для всего этого. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+[x] Создание GUI для всего этого. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
 [x] доработка графики: вшить отрисовку не через str(world), а напрямую ([@walkingpendulum](https://github.com/walkingpendulum))
 
