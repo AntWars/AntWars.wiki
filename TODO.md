@@ -1,12 +1,12 @@
 [x] Разобраться с вики
 
-[] Создание обёртки для стратегий — «низкий» уровень (склеить всё это, экзекнуть, добыть классы). ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+[x] Создание обёртки для стратегий — «низкий» уровень (склеить всё это, экзекнуть, добыть классы). ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
-[] Создание обёртки для стратегий — «высокий» уровень — скомпоновать, прилепить дескрипшн, имя и версию, вернуть в каком-нибудь виде). ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+[x] Создание обёртки для стратегий — «высокий» уровень — скомпоновать, прилепить дескрипшн, имя и версию, вернуть в каком-нибудь виде). ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
-[] Определение что такое этот «какой-нибудь» вид. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+[x] Определение что такое этот «какой-нибудь» вид. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
-[] Создание GUI для всего этого.
+[] Создание GUI для всего этого. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
 [x] доработка графики: вшить отрисовку не через str(world), а напрямую ([@walkingpendulum](https://github.com/walkingpendulum))
 
