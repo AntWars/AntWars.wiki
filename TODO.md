@@ -14,7 +14,9 @@
 
 [x] поддержка скинов :) "няшный конструктор" и "суровый линуксоид" ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
-[] Графический конфигуратор ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+[x] Графический конфигуратор ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
+
+[] Присобачить обратно консоль
 
 [] Нормальные логи, возможность replay'я записи
 
