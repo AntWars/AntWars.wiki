@@ -30,6 +30,6 @@
 
 [] Перевести Wiki на английский.
 
-[] Набросать сайт, например, на Github Pages.
+[] Набросать сайт, например, на Github Pages. ([@Artom-Kozincev](https://github.com/Artom-Kozincev))
 
 [] Завершение игры
