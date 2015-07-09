@@ -41,6 +41,7 @@
     'BaseClass': %YourCustomBaseClass,
     'AntClass': %YourCustomAntClass
 }`
+
 Обратите внимание, что два последних значения -- не строки, а объекты типа `type`. Примеры ищите в папке `strategies`
 
 
